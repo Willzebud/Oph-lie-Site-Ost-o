@@ -73,6 +73,8 @@ const config: Config = {
       },
     },
   },
+  // Chargement CommonJS existant conservé (règle ajoutée par eslint-config-next 16).
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
   plugins: [require("tailwindcss-animate")],
 };
 export default config;
