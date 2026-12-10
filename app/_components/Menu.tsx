@@ -17,6 +17,9 @@ export const Menu = ({ heroHeight }: MenuProps) => {
   const { width } = useWindowSize();
 
   useEffect(() => {
+    // Comportement existant conservé tel quel lors de la migration Next 16 :
+    // règle introduite par eslint-plugin-react-hooks 7, sans impact fonctionnel ici.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsClient(true);
   }, []);
 
